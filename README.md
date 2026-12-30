@@ -44,6 +44,6 @@ Diccionarios, matrices, funciones, lectura de archivos, criterios de desempate, 
 - Tiara Menendez
 - Francesco Pollio ([@francescopolliori](https://github.com/francescopolliori))
 - Yasmin Rodriguez
-- Federico Titonell
+- Federico Tittonell
 
 Es el código que entregamos, con cambios menores en los nombres de los archivos y en algunos mensajes.
